@@ -1,0 +1,33 @@
+{
+  "name": "eventempire",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "webpack serve --mode development",
+    "build": "webpack --mode production",
+    "test": "node tests/smoke.cjs",
+    "format": "prettier --write src tests"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap": "^5.3.9",
+    "bootstrap-icons": "^1.13.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "css-loader": "^7.1.5",
+    "esbuild-loader": "^4.5.0",
+    "html-webpack-plugin": "^5.6.8",
+    "prettier": "^3.10.3",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.114.2",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.4.1"
+  }
+}
